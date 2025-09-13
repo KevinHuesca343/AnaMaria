@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Portfolio - Fotografía de Naturaleza</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="master.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-book" viewBox="0 0 16 16">
+  <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/>
+</svg>
+                Ae._gg
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Acerca</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Capturando la Belleza Natural de Ana Maria</h1>
+            <p>Una web dedicada solo a tu persona</p>
+            <a href="#portfolio" class="cta-button">Ver sobre Mi</a>
+        </div>
+        <div class="scroll-indicator" onclick="scrollToSection('about')">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <div class="container">
+            <h2 class="section-title">Acerca de Mí</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img6.png" alt="Fotógrafo en acción">
+                </div>
+                <div class="about-text">
+                    <p>Anamaría :3</p>
+                        <p>she/her</p>
+                        <p>Maestra en educación preescolar. 🖍💘
+                        USAC 💙💛
+                        <p> "... we should stick together."🤍</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio fade-in">
+        <div class="container">
+            <h2 class="section-title">Sobre todo tú </h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="img2.png" alt="Paisajes montañosos">
+                    <div class="portfolio-overlay">
+                        <h3>Paisajes Montañosos</h3>
+                        <p>Majestuosas montañas capturadas en su momento más dramático</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img3.png" alt="Vida silvestre">
+                    <div class="portfolio-overlay">
+                        <h3>Vida Silvestre</h3>
+                        <p>Animales en su hábitat natural, comportamientos únicos</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img4.png" alt="Bosques místicos">
+                    <div class="portfolio-overlay">
+                        <h3>Bosques Místicos</h3>
+                        <p>La magia oculta en los bosques más antiguos del mundo</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img5.png" alt="Lagos cristalinos">
+                    <div class="portfolio-overlay">
+                        <h3>Lagos Cristalinos</h3>
+                        <p>Reflejos perfectos en aguas prístinas de montaña</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img1.png" alt="Costas salvajes">
+                    <div class="portfolio-overlay">
+                        <h3>Iluminar en un sendero de oscuridad</h3>
+                        <p>Y es solo por la conciencia de la muerte que nos apresuramos a construir ese ser que deberíamos ser. 🧝🏼‍♀️</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img7.png" alt="Desiertos infinitos">
+                    <div class="portfolio-overlay">
+                        <h3>Desiertos Infinitos</h3>
+                        <p>La belleza austera y poderosa de los paisajes desérticos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services fade-in">
+        <div class="container">
+            <h2 class="section-title">Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Fotografía de Paisajes</h3>
+                    <p>Captura profesional de paisajes naturales, desde amaneceres épicos hasta atardeceres dramáticos en los lugares más espectaculares.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Vida Silvestre</h3>
+                    <p>Documentación respetuosa de animales en su hábitat natural, capturando comportamientos únicos y momentos íntimos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Expediciones Fotográficas</h3>
+                    <p>Tours guiados a ubicaciones remotas y extraordinarias para fotógrafos que buscan capturar lo imposible.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Workshops y Cursos</h3>
+                    <p>Enseñanza de técnicas avanzadas de fotografía de naturaleza, composición y post-procesado profesional.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Impresiones Fine Art</h3>
+                    <p>Impresiones de alta calidad en diversos materiales, perfectas para decoración o colecciones de arte.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Proyectos Editoriales</h3>
+                    <p>Colaboración en libros, revistas y documentales sobre naturaleza y conservación ambiental.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Hablemos de tu próximo proyecto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ciudad de México, México</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+52 55 1234 5678</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@natureshots.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.natureshots.com</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" required placeholder="¿En qué puedo ayudarte?">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-500px"></i></a>
+            </div>
+            <p>&copy; 2025 NatureShots. Todos los derechos reservados.</p>
+            <p>Capturando la belleza del mundo natural, una fotografía a la vez.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Add click event to nav links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href').substring(1);
+                scrollToSection(targetId);
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(e.target);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const subject = formData.get('subject');
+            const message = formData.get('message');
+            
+            // Simulate form submission
+            const submitBtn = document.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.textContent = 'Enviando...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert(`¡Gracias ${name}! Tu mensaje ha sido enviado correctamente. Te contactaré pronto.`);
+                e.target.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+
+        // Portfolio item click effects
+        document.querySelectorAll('.portfolio-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const title = item.querySelector('h3').textContent;
+                const description = item.querySelector('p').textContent;
+                
+                // Create modal effect (you can expand this)
+                const modal = document.createElement('div');
+                modal.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0, 0, 0, 0.9);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                `;
+                
+                modal.innerHTML = `
+                    <div style="
+                        background: white;
+                        padding: 2rem;
+                        border-radius: 15px;
+                        max-width: 500px;
+                        text-align: center;
+                        color: #333;
+                        transform: scale(0.8);
+                        transition: transform 0.3s ease;
+                    ">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-color);">${title}</h3>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.6;">${description}</p>
+                        <button onclick="this.closest('.modal-backdrop').remove()" style="
+                            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+                            color: white;
+                            border: none;
+                            padding: 10px 20px;
+                            border-radius: 25px;
+                            cursor: pointer;
+                            font-weight: bold;
+                        ">Cerrar</button>
+                    </div>
+                `;
+                
+                modal.className = 'modal-backdrop';
+                document.body.appendChild(modal);
+                
+                // Animate in
+                requestAnimationFrame(() => {
+                    modal.style.opacity = '1';
+                    modal.querySelector('div').style.transform = 'scale(1)';
+                });
+                
+                // Close on backdrop click
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        modal.remove();
+                    }
+                });
+            });
+        });
+
+        // Service cards hover effects
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.service-icon i');
+                icon.style.transform = 'rotateY(360deg)';
+                icon.style.transition = 'transform 0.6s ease';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.service-icon i');
+                icon.style.transform = 'rotateY(0deg)';
+            });
+        });
+
+        // Parallax effect for hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Typing effect for hero title
+        function typeWriter(element, text, speed = 100) {
+            let i = 0;
+            element.innerHTML = '';
+            
+            function typing() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(typing, speed);
+                }
+            }
+            typing();
+        }
+
+        // Initialize typing effect when page loads
+        window.addEventListener('load', () => {
+            const heroTitle = document.querySelector('.hero h1');
+            const originalText = heroTitle.textContent;
+            setTimeout(() => {
+                typeWriter(heroTitle, originalText, 80);
+            }, 500);
+        });
+
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+
+        // Easter egg: Konami code
+        let konamiCode = [];
+        const konamiSequence = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65];
+        
+        document.addEventListener('keydown', (e) => {
+            konamiCode.push(e.keyCode);
+            if (konamiCode.length > konamiSequence.length) {
+                konamiCode.shift();
+            }
+            
+            if (konamiCode.join(',') === konamiSequence.join(',')) {
+                // Easter egg effect
+                document.body.style.filter = 'hue-rotate(180deg)';
+                setTimeout(() => {
+                    document.body.style.filter = 'none';
+                    alert('🌿 ¡Has desbloqueado el modo naturaleza secreta! 🌿');
+                }, 1000);
+            }
+        });
+
+        // Mobile menu toggle (basic implementation)
+        const createMobileMenu = () => {
+            if (window.innerWidth <= 768) {
+                const navbar = document.querySelector('.nav-container');
+                const navMenu = document.querySelector('.nav-menu');
+                
+                if (!document.querySelector('.mobile-toggle')) {
+                    const mobileToggle = document.createElement('button');
+                    mobileToggle.className = 'mobile-toggle';
+                    mobileToggle.innerHTML = '☰';
+                    mobileToggle.style.cssText = `
+                        background: none;
+                        border: none;
+                        color: white;
+                        font-size: 1.5rem;
+                        cursor: pointer;
+                        display: block;
+                    `;
+                    
+                    mobileToggle.addEventListener('click', () => {
+                        navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '100%';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.background = 'rgba(45, 80, 22, 0.95)';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.padding = '1rem';
+                    });
+                    
+                    navbar.appendChild(mobileToggle);
+                }
+            }
+        };
+
+        // Initialize mobile menu
+        createMobileMenu();
+        window.addEventListener('resize', createMobileMenu);
+    </script>
+</body>
+</html>
